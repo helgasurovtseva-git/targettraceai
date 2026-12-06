@@ -1,1 +1,0 @@
-document.getElementById('year')?.replaceChildren(String(new Date().getFullYear()));const m=document.querySelector('.menu'),n=document.querySelector('header nav');m?.addEventListener('click',()=>n?.classList.toggle('open'));
